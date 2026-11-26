@@ -16,7 +16,6 @@
     ../../baseconf.nix
     ./build-machines.nix
     ../../services.nix
-    inputs.hyprland.nixosModules.default
   ];
 
   # Bootloader.
@@ -28,9 +27,9 @@
   boot.kernelPackages = pkgs.linuxKernel.packages.linux_xanmod_stable;
 
   # sched_ext: xanmod ships CONFIG_SCHED_CLASS_EXT=y
-  services.scx = {
+  services.scx-loader = {
     enable = true;
-    scheduler = "scx_lavd";
+    config.default_sched = "scx_lavd";
   };
 
   boot.initrd.luks.devices."luks-017b78f4-bbac-4bb5-9444-552eff123289".device =

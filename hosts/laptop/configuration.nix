@@ -13,7 +13,6 @@
     ./hardware-configuration.nix
     ../../baseconf.nix
     ../../services.nix
-    inputs.hyprland.nixosModules.default
   ];
 
   # Bootloader.

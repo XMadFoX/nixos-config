@@ -12,7 +12,6 @@
     ./hardware-configuration.nix
     ../../baseconf.nix
     ../../services.nix
-    inputs.hyprland.nixosModules.default
     inputs.lanzaboote.nixosModules.lanzaboote
   ];
 

@@ -458,7 +458,8 @@ in
         lunar-client
         zulu # 21
         zulu21
-        zulu8
+        # gtk2 is marked broken; JDK 8 is the only zulu that pulls it in (GTK L&F).
+        (zulu8.override { gtkSupport = false; })
         zulu17
         jre17_minimal
         # graalvmPackages.graalvm-oracle_17

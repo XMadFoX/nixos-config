@@ -129,7 +129,7 @@ in
     ];
   };
 
-  services.handy.enable = true;
+  # services.handy.enable = true; # temp: handy fails to link (-lsqlite3) on current nixpkgs
 
   imports = [
     inputs.umbriel.homeModules.default

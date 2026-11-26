@@ -53,7 +53,7 @@ in
         touchpad.tap = true;
         touchpad.natural_scroll = false;
         mouse.sensitivity = 0.0;
-        focus.follows_mouse = true;
+        focus.follows_mouse = "sloppy";
         cursor.follows_focus = true;
       };
 

@@ -138,6 +138,7 @@
         let
           pkgs = import nixpkgs {
             inherit system;
+            config.allowUnfree = true;
             overlays = [
               (import ./overlays/llama-cpp-turboquant.nix)
               (import ./overlays/zed-editor.nix)
@@ -197,7 +198,6 @@
               home-manager.extraSpecialArgs = { inherit inputs; };
               home-manager.users.madfox = {
                 imports = [
-                  inputs.hyprland.homeManagerModules.default
                   inputs.vicinae.homeManagerModules.default
                   inputs.handy.homeManagerModules.default
                   inputs.nsticky.homeModules.default
@@ -211,7 +211,7 @@
               home-manager.backupFileExtension = "backup";
 
               programs.umbriel.enable = true;
-              programs.handy.enable = true;
+              # programs.handy.enable = true; # temp: handy fails to link (-lsqlite3) on current nixpkgs
               users.users.madfox.extraGroups = [ "input" ];
 
               # Optionally, use home-manager.extraSpecialArgs to pass arguments to home.nix
@@ -285,7 +285,6 @@
               home-manager.extraSpecialArgs = { inherit inputs; };
               home-manager.users.madfox = {
                 imports = [
-                  inputs.hyprland.homeManagerModules.default
                   inputs.vicinae.homeManagerModules.default
                   inputs.handy.homeManagerModules.default
                   inputs.nsticky.homeModules.default
@@ -298,7 +297,7 @@
               };
               home-manager.backupFileExtension = "backup";
 
-              programs.handy.enable = true;
+              # programs.handy.enable = true; # temp: handy fails to link (-lsqlite3) on current nixpkgs
               users.users.madfox.extraGroups = [ "input" ];
             }
           )
@@ -362,7 +361,6 @@
               home-manager.extraSpecialArgs = { inherit inputs; };
               home-manager.users.madfox = {
                 imports = [
-                  inputs.hyprland.homeManagerModules.default
                   inputs.vicinae.homeManagerModules.default
                   inputs.handy.homeManagerModules.default
                   inputs.nsticky.homeModules.default
@@ -375,7 +373,7 @@
               };
               home-manager.backupFileExtension = "backup";
 
-              programs.handy.enable = true;
+              # programs.handy.enable = true; # temp: handy fails to link (-lsqlite3) on current nixpkgs
             }
           )
         ];
