@@ -108,6 +108,15 @@ in
           opacity = 1.0;
         }
         {
+          match.app_id = [
+            "^org\\.keepassxc\\.KeePassXC$"
+            "^org\\.gnome\\.World\\.Secrets$"
+            "^org\\.telegram\\.desktop$"
+            "^legcord$"
+          ];
+          block_capture = true;
+        }
+        {
           match.app_id = "^(kitty|Alacritty|com.mitchellh.ghostty)$";
           blur = true;
           blur_optimized = false;
