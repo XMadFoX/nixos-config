@@ -42,6 +42,10 @@
   };
   nix.optimise.automatic = true;
 
+  # Shared compiler cache for local builds that opt in (overlays/llama-cpp.nix).
+  programs.ccache.enable = true;
+  nix.settings.extra-sandbox-paths = [ config.programs.ccache.cacheDir ];
+
   networking.hostName = "saperavi";
   networking.networkmanager.enable = true;
 
