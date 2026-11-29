@@ -471,16 +471,9 @@ in
         llm-agents.beads-viewer
         llm-agents.beads-rust
         llm-agents.mardi-gras
-        # GNU ld rejects overlapping unwind records from herdr's Zig dependency.
-        (llm-agents.herdr.overrideAttrs (old: {
-          nativeBuildInputs = (old.nativeBuildInputs or [ ]) ++ [
-            clang
-            lld
-          ];
-          env = (old.env or { }) // {
-            RUSTFLAGS = (old.env.RUSTFLAGS or "") + " -C linker=clang -C link-arg=-fuse-ld=lld";
-          };
-        }))
+        llm-agents.herdr-core
+        llm-agents.herdr-app
+        llm-agents.herdr
         llm-agents.agent-deck
         llm-agents.agentsview # usage
         llm-agents.ccusage # usage
