@@ -33,6 +33,9 @@ in
   ];
 
   nix = {
+    # Flake-only: drops the channels entry from NIX_PATH and removes nix-channel.
+    # <nixpkgs> still resolves via nixpkgs=flake:nixpkgs (the flake's locked input).
+    channel.enable = false;
     settings = {
       auto-optimise-store = true;
       max-jobs = "auto";
