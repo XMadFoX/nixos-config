@@ -159,6 +159,12 @@
 
   services.syncthing.enable = true;
 
+  services.hardware.openrgb = {
+    enable = true;
+    package = pkgs.openrgb-with-all-plugins;
+    motherboard = "intel";
+  };
+
   users.users.madfox = {
     isNormalUser = true;
     description = "Kate";

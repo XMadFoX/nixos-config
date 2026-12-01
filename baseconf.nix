@@ -243,13 +243,14 @@ in
         spotify
         krita # Digital painting and image editing
         inkscape # Vector graphics editor
-        openrgb
         gparted
         beekeeper-studio
         anki # cards
         crow-translate
         super-productivity
-      ];
+      ]
+      # services.hardware.openrgb installs its own configured package (e.g. openrgb-with-all-plugins).
+      ++ lib.optional (!config.services.hardware.openrgb.enable) openrgb;
 
       mediaPkgs = [
         spotify # Music streaming service
