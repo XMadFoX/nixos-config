@@ -33,6 +33,8 @@ in
   home.homeDirectory = "/home/madfox";
   home.packages = [ nvfAlias ] ++ lib.optional nvfIsDefault nvfNeovim;
 
+  programs.luciole.enable = true;
+
   programs.nsticky = {
     enable = true;
     settings = {

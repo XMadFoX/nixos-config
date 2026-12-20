@@ -76,6 +76,9 @@
     noctalia = {
       url = "github:noctalia-dev/noctalia";
     };
+    luciole = {
+      url = "github:noctalia-dev/luciole";
+    };
     umbriel = {
       # Umbriel vendors SceneFX as a submodule, so use the git fetcher.
       url = "git+https://github.com/noctalia-dev/umbriel?submodules=1";
@@ -206,6 +209,7 @@
                   mango.hmModules.mango
                   inputs.dms.homeModules.dank-material-shell
                   inputs.noctalia.homeModules.default
+                  inputs.luciole.homeModules.default
                 ];
               };
               home-manager.backupFileExtension = "backup";
@@ -293,6 +297,7 @@
                   mango.hmModules.mango
                   inputs.dms.homeModules.dank-material-shell
                   inputs.noctalia.homeModules.default
+                  inputs.luciole.homeModules.default
                 ];
               };
               home-manager.backupFileExtension = "backup";
@@ -369,6 +374,7 @@
                   mango.hmModules.mango
                   inputs.dms.homeModules.dank-material-shell
                   inputs.noctalia.homeModules.default
+                  inputs.luciole.homeModules.default
                 ];
               };
               home-manager.backupFileExtension = "backup";
